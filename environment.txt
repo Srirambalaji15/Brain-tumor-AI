@@ -1,0 +1,6 @@
+Python 3.12.16
+NumPy 2.3.5
+SciPy 1.17.0
+scikit-learn 1.8.0
+Matplotlib 3.10.8
+Pillow 13.0.0

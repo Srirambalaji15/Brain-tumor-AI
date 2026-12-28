@@ -1,0 +1,11 @@
+test_generator (test_pipeline.PipelineTests.test_generator) ... ok
+test_gradients_numerically (test_pipeline.PipelineTests.test_gradients_numerically) ... ok
+test_heads_and_gradcam (test_pipeline.PipelineTests.test_heads_and_gradcam) ... ok
+test_manifest_loads_valid_splits (test_pipeline.PipelineTests.test_manifest_loads_valid_splits) ... ok
+test_manifest_rejects_patient_leakage (test_pipeline.PipelineTests.test_manifest_rejects_patient_leakage) ... ok
+test_optimizer_and_checkpoint (test_pipeline.PipelineTests.test_optimizer_and_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.104s
+
+OK
